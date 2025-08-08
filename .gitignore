@@ -1,0 +1,52 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.dll
+*.egg-info/
+.eggs/
+.dist-info/
+dist/
+build/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment/config
+.env
+.env.*
+.python-version
+
+# OS/editor
+.DS_Store
+.vscode/
+.idea/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Caches
+.cache/
+.mypy_cache/
+.pytest_cache/
+
+# Logs
+logs/
+*.log
+
+# Data/model artifacts (keep repo lean)
+outputs/
+*.parquet
+*.json
+*.csv
+*.joblib
+*.pkl
+*.h5
+*.onnx
+
+# Misc
+Thumbs.db
